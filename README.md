@@ -37,7 +37,7 @@ Software Engineering | Product Development | Artificial Intelligence | Machine L
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/udayagiri-yashwanthsriram/)
+- [LinkedIn](https://www.linkedin.com/in/udayagiri-yashwanthsriram/)
 - GitHub: [My GitHub Profile](https://github.com/udayagiriyashwanthsriram)
 
 ---
