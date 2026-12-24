@@ -1,45 +1,40 @@
+Udayagiri Yashwanth Sri Ram
+B.Tech Artificial Intelligence & Machine Learning Student | Python | FastAPI | SQL | Applied AI/ML
 
-# Hi there, I'm Yashwanth 👋
+I am an undergraduate student at Dr. RVR & NRI University, interested in software engineering, backend development and practical applications of AI and machine learning.
 
-### B.Tech AI & ML Student | Aspiring Software Developer
+I build projects that solve concrete workflow and data problems. My work includes REST APIs, database-backed applications, NLP-based issue triage and deterministic data reconciliation.
+Featured Projects
+1. ReconcileX — Data Quality & Reconciliation Workbench
+A local-first application for profiling CSV datasets, matching records across independent sources, identifying mismatches and duplicates, managing review states, preserving run history and exporting findings.
 
-I'm currently pursuing a Bachelor of Technology in Artificial Intelligence and Machine Learning at Dr. RVR & NRI University.
+Tech: Python, FastAPI, SQLite, HTML, CSS, JavaScript, Pytest
 
-I am passionate about technology, software development, problem-solving, and exploring Artificial Intelligence and Machine Learning.
+Repository
+2. IssueLens — Explainable Issue Triage & Intelligence Platform
+An issue-management application with rule-based triage suggestions, TF-IDF and cosine-similarity-based related-issue ranking, status workflows, human review and activity history.
 
-## 👨‍💻 About Me
+Tech: Python, FastAPI, SQLite, scikit-learn, HTML, CSS, JavaScript
 
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning (2025–2028)
-- 🎓 Diploma in Computer Engineering (CME), 2022–2025
-- 💻 Learning Python, C, and Web Technologies
-- 🧠 Interested in Software Engineering, AI/ML, and Product Development
-- 🌱 Currently strengthening my programming and problem-solving skills
-- 🚀 Interested in building practical technology solutions
+Repository
+3. BenchLog — Laboratory Equipment & Maintenance Tracker
+A laboratory operations application for equipment records, maintenance reporting, duplicate active-fault detection, repair-status tracking and maintenance history.
 
-## 🛠️ Technical Skills
+Tech: Python, FastAPI, SQLite, SQLAlchemy, HTML, CSS, JavaScript, Pytest
 
-- **Programming:** Python, C
-- **Web Technologies:** HTML
-- **Areas of Interest:** Artificial Intelligence, Machine Learning
-- **Other Interests:** Computer Networking, Cybersecurity, IoT
-
-## 📚 Currently Learning
-
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- SQL and Database Management
-- Git and GitHub
-- Software Development
-
-## 🎯 Career Interests
-
-Software Engineering | Product Development | Artificial Intelligence | Machine Learning
-
-## 🤝 Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/udayagiri-yashwanthsriram/)
-- GitHub: [My GitHub Profile](https://github.com/udayagiriyashwanthsriram)
-
----
-
-⭐ Always learning, exploring, and improving through practical experience.
+Repository
+Technical Skills
+- Programming: Python, SQL, JavaScript, C (fundamentals)
+- Backend: FastAPI, REST APIs, Uvicorn
+- Databases: SQLite, SQLAlchemy, relational data modelling
+- AI / ML: scikit-learn, NLP fundamentals, TF-IDF, cosine similarity, text classification
+- Frontend: HTML, CSS, JavaScript
+- Testing & Tools: Pytest, unittest, Git, GitHub, VS Code
+Education
+- B.Tech — Artificial Intelligence & Machine Learning, Dr. RVR & NRI University (2025–2028)
+- Diploma — Computer Engineering, Dhanekula Institute of Engineering & Technology (2022–2025)
+Current Focus
+Strengthening Python, data structures and algorithms, object-oriented programming, SQL, backend engineering and applied machine-learning fundamentals.
+Connect
+- LinkedIn: Udayagiri Yashwanth Sri Ram
+- GitHub: udayagiriyashwanthsriram
